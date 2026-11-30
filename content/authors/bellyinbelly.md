@@ -14,7 +14,7 @@ books:
 <img src="https://media.catoblepaspress.ru/authors/bellyinbelly/portrait.webp" alt="Маруся Навка" loading="lazy">
 
 ## Об авторе
-Маруся Навка (2001, Санкт-Петербург) — поэт, панк, музыкант. Автор поэмы «Собачья родинка». Лауреат [[voxcatoblepae|Vox Catoblepae]] 2025.
+Маруся Навка (2001, Санкт-Петербург) — поэт, панк, музыкант. Автор поэмы «Собачья родинка», сборника стихов [[biastape|косая бейка]] . Лауреат [[voxcatoblepae|Vox Catoblepae]] 2025.
 
 *Фотография: [[asp|Александр Спиридонов-мл.]], 2026*
 ### Биография
@@ -33,8 +33,13 @@ books:
 - [[biastape|косая бейка]]. СПб.: Катоблепас, 2026
 - Поэма «Собачья родинка», самиздат, 2025
 ## Интервью
-- [[interviews/marusya-navka-kosaya-beyka|О «косой бейке», стихах, музыке и театре]], август 2026
+- [Маруся Навка. Кусочки реальности](https://telegra.ph/MARUSYA-NAVKA-KUSOCHKI-REALNOSTI-11-30), [лесные авторы](https://t.me/lesnieavtory), ноябрь 2026
+- [[interviews/marusya-navka-kosaya-beyka|О «косой бейке», стихах, музыке и театре]], Катоблепас, август 2026
+## Стихи
+- [Волны](https://waves.rs/authors/212)
+- [Полутона](https://polutona.ru/?show=marusya_navka)
 ## Музыка
+- Инди-поп группа «бобок», anti-folk / weird pop альбом [Спасибо, Мария](https://zvonko.link/eto), 2026
 - Инди-поп группа «бобок», альбом [Спасибо, Мария](https://zvonko.link/spasibomaria), 2026
 ## Театр
 - [Signa](https://signa.dk/projects_pid=111178.html) — [Playthings](https://oteatre.info/signa-zapiski-iz-vosmogo-doma/), 2019
