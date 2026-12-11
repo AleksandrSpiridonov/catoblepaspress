@@ -8,8 +8,9 @@ year: 2026
 status: Готовится к изданию
 formats:
   - Печатная книга
-  - Электронная книга
-cover: "https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp"
+  - PDF
+  - EPUB
+cover: https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp
 ---
 
 ![Юрий Оленев — Angst und Anwesenheit. Визуализация обложки](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)

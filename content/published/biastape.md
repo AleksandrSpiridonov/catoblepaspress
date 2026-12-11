@@ -9,7 +9,8 @@ status: Доступно для заказа
 formats:
   - Печатная книга
   - PDF
-cover: "https://catoblepaspress.ru/images/biastape.webp"
+  - EPUB
+cover: https://catoblepaspress.ru/images/biastape.webp
 ---
 
 ![[biastape.webp]]
