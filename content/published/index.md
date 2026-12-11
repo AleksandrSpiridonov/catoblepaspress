@@ -7,6 +7,13 @@ aliases:
 ![[editions.base]]
 
 ## Издания
+### [[angst-und-anwesenheit|«Angst und Anwesenheit» — Юрий Оленев]]
+Первый сборник стихов. Готовится к изданию в печатном и электронном виде.
+
+![Визуализация обложки «Angst und Anwesenheit»](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
+
+**[[angst-und-anwesenheit#Предварительная заявка|Оставить предварительную заявку →]]**
+
 ### [[new-ideas-in-art|«Новые идеи в искусстве» — Евгений Медведев]]
 Книга об искусстве, 2026. Готовится к изданию.
 

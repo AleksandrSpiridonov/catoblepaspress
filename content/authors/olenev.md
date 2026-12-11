@@ -94,6 +94,9 @@ avatar: "https://media.catoblepaspress.ru/authors/olenev/portrait.webp"
 Будь щедр и скуп на них и ты  
 И поразишь сердца людей  
 Жемчужинами своих идей  
+## Книги
+- [[published/angst-und-anwesenheit|Angst und Anwesenheit]] — первый сборник стихов, готовится к изданию. Принимаем предварительные заявки.
+
 ## Участие в журнале
 - [[№ 1 (1)|Выпуск № 1 (1)]]
 - [[№ 13 (6)|Выпуск № 13 (6)]]
