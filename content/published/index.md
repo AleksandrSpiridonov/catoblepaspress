@@ -10,7 +10,7 @@ aliases:
 ### [[published/angst-und-anwesenheit|«Angst und Anwesenheit» — Юрий Оленев]]
 Первый сборник стихов. Готовится к изданию в печатном и электронном виде.
 
-![Визуализация обложки «Angst und Anwesenheit»](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
+<img src="https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp" alt="Визуализация обложки «Angst und Anwesenheit»" width="420" style="max-width: 100%; height: auto;" loading="lazy">
 
 **[[published/angst-und-anwesenheit#Предварительная заявка|Оставить предварительную заявку →]]**
 
