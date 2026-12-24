@@ -34,5 +34,3 @@ tags:
 - [[№ 55 (9)|Выпуск № 55 (9)]]
 ## Статьи
 - [[thebridgeonthedrina|Мост на Дрине]]
-## Контакты
-- [e-mail](mailto:ungh@catoblepaspress.ru)
