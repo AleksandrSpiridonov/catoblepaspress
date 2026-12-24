@@ -2,11 +2,14 @@
 aliases:
   - Константин Верстуков
 title: Константин Верстуков
+avatar: https://media.catoblepaspress.ru/authors/kovers/kovers.webp
 description: Писатель-фантаст, лингвист, создатель искусственного языка, автор цикла повестей "Сага о двух Империях"
 tags:
   - писатель
   - лингвист
 ---
+<img src="https://media.catoblepaspress.ru/authors/kovers/kovers.webp" alt="Константин Верстуков" loading="lazy">
+
 ## Об авторе
 Константин Верстуков (2001, Санкт-Петербург)— писатель-фантаст, лингвист, создатель собственного искусственного языка. Автор цикла повестей "[Сага о двух Империях](https://litnet.com/ru/kovers-u10651270/stories)".
 ## Участие в журнале
