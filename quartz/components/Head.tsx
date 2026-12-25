@@ -85,7 +85,7 @@ export default (() => {
         <meta name="description" content={description} />
         <meta name="copyright" content="© 2025–2026 Издательство «Катоблепас»" />
         <meta name="generator" content="Quartz" />
-        <script type="module" src={joinSegments(baseDir, "static/seasonal-snow.js?v=20261224-1")} />
+        <script type="module" src={joinSegments(baseDir, "static/seasonal-snow.js?v=20261224-2")} />
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js

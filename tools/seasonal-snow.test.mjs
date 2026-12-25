@@ -7,7 +7,7 @@ const source = readFileSync(new URL("../quartz/static/seasonal-snow.js", import.
 
 // Run the real animation with a deterministic clock and record its Canvas paths.
 // Hidden popovers keep layout boxes in Quartz, just as they do in the browser.
-function scene({ twoSurfaces = false, hostname = "localhost" } = {}) {
+function scene({ twoSurfaces = false, hostname = "localhost", mobile = false } = {}) {
   const element = () => ({
     handlers: new Map(),
     addEventListener(name, fn) {
@@ -26,10 +26,12 @@ function scene({ twoSurfaces = false, hostname = "localhost" } = {}) {
     ["toggle", "speed", "reset", "drift"].map((id) => [id, element()]),
   )
   let paths = []
+  let particles = []
   let path = []
   const context = {
     clearRect() {
       paths = []
+      particles = []
     },
     beginPath() {
       path = []
@@ -43,7 +45,9 @@ function scene({ twoSurfaces = false, hostname = "localhost" } = {}) {
     quadraticCurveTo(x, y, endX, endY) {
       path.push([x, y], [endX, endY])
     },
-    arc() {},
+    arc(x, y, radius) {
+      particles.push({ x, y, radius })
+    },
     closePath() {},
     setTransform() {},
     createLinearGradient() {
@@ -70,6 +74,7 @@ function scene({ twoSurfaces = false, hostname = "localhost" } = {}) {
     rect: { left: 100, top: 400, width: 300, height: 180, right: 400 },
   }
   surface.getBoundingClientRect = () => surface.rect
+  if (mobile) surface.rect = { left: 0, top: 250, width: 390, height: 180, right: 390 }
   const second = { ...element(), rect: { ...surface.rect, left: 500, right: 800 } }
   second.getBoundingClientRect = () => second.rect
   const popover = { ...element(), hidden: true }
@@ -98,8 +103,8 @@ function scene({ twoSurfaces = false, hostname = "localhost" } = {}) {
     location: { hostname },
     document,
     window,
-    innerWidth: 1000,
-    innerHeight: 800,
+    innerWidth: mobile ? 390 : 1000,
+    innerHeight: mobile ? 844 : 800,
     devicePixelRatio: 1,
     Math: Object.assign(Object.create(Math), {
       random: () => {
@@ -127,6 +132,7 @@ function scene({ twoSurfaces = false, hostname = "localhost" } = {}) {
   vm.runInNewContext(source, sandbox)
   return {
     hasPanel: () => shadow.innerHTML.includes("<aside"),
+    particles: () => particles,
     frame(now) {
       const fn = callback
       assert.ok(fn, "animation is running")
@@ -188,4 +194,26 @@ test("public site runs snowfall without creating preview controls", () => {
     assert.equal(page.hasPanel(), false)
   }
   assert.equal(scene().hasPanel(), true, "local controls remain available for development")
+})
+
+test("wind carries snow consistently from left to right", () => {
+  const page = scene({ mobile: true })
+  page.frame(1000)
+  const before = new Map(page.particles().map((p) => [p.radius, p]))
+  page.frame(1016)
+  const pairs = page.particles().filter((p) => before.has(p.radius) && p.x > 2 && p.x < 388)
+  assert.ok(pairs.length > 10)
+  assert.ok(
+    pairs.every((p) => p.x > before.get(p.radius).x),
+    "gentle gusts must not reverse the left-to-right wind",
+  )
+})
+
+test("side entry sustains snow in the lower mobile viewport below a full-width ledge", () => {
+  const page = scene({ mobile: true })
+  for (let i = 0; i < 4800; i++) page.frame(1000 + (i * 1000) / 60)
+  assert.ok(
+    page.particles().some((p) => p.x >= 0 && p.x < 390 && p.y > 600 && p.y < 820),
+    "lower screen must keep receiving fresh snow even when the upper ledge catches all top arrivals",
+  )
 })

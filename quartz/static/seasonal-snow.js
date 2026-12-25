@@ -64,12 +64,16 @@ if ((localPreview || publicSite) && !document.getElementById("catoblepas-snow"))
   const selectors = ".bases-card, .callout, .graph-outer, .toc, article img, article h2, article h3"
 
   function freshFlake(flake, anywhere = false) {
-    flake.x = rand(0, width)
-    flake.y = anywhere ? rand(-height, height) : rand(-80, -5)
     flake.radius = rand(0.65, 1.8)
-    flake.velocity = rand(22, 52)
-    flake.wind = rand(-8, 16)
+    flake.velocity = rand(26, 48)
+    flake.wind = rand(14, 24)
     flake.phase = rand(0, Math.PI * 2)
+    // Match the incoming flux to both exposed edges. Tall phone viewports
+    // receive more side arrivals, including below wide snow-catching ledges.
+    const sideChance = (19 * height) / Math.max(1, 19 * height + 37 * width)
+    const fromLeft = !anywhere && Math.random() < sideChance
+    flake.x = fromLeft ? -flake.radius - rand(1, 12) : rand(0, width)
+    flake.y = anywhere ? rand(0, height) : fromLeft ? rand(0, height) : rand(-45, -5)
     return flake
   }
 
@@ -271,10 +275,12 @@ if ((localPreview || publicSite) && !document.getElementById("catoblepas-snow"))
     const piles = [...visibleSurfaces, ground]
     for (const flake of flakes) {
       const oldY = flake.y
-      flake.x += (flake.wind + Math.sin(now / 2200 + flake.phase) * 10) * dt
+      flake.x += (flake.wind + Math.sin(now / 2200 + flake.phase) * 4) * dt
       flake.y += flake.velocity * dt
-      if (flake.x < -4) flake.x = width + 3
-      if (flake.x > width + 4) flake.x = -3
+      if (flake.x > width + flake.radius) {
+        freshFlake(flake)
+        continue
+      }
       let hit = null
       let highest = Infinity
       for (const pile of piles) {
