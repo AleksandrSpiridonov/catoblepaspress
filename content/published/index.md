@@ -7,6 +7,13 @@ aliases:
 ![[editions.base]]
 
 ## Издания
+### [[published/bastards-of-sensation|«Ублюдки ощущений» — Евгений Лебедев]]
+Сборник из 52 стихотворений, 2026. PDF — **350 ₽**. С видеочтениями автора по меткам на страницах.
+
+![Визуализация книги «Ублюдки ощущений»](../images/bastards-of-sensation.webp)
+
+**[[published/bastards-of-sensation#Заказать|Заказать PDF →]]**
+
 ### [[published/angst-und-anwesenheit|«Angst und Anwesenheit» — Юрий Оленев]]
 Первый сборник стихов. Готовится к изданию в печатном и электронном виде.
 

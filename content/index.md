@@ -14,6 +14,7 @@ _[[medvedevartist|Евгений Медведев]] Город, 2018_
 
 > [!abstract] Сейчас в «Катоблепасе»
 >
+> - <strong><a href="./published/bastards-of-sensation#заказать" class="internal" data-metrika-goal="order_click">«Ублюдки ощущений» Евгения Лебедева — PDF за 350 ₽</a></strong> — 52 стихотворения и видеочтения автора по меткам в книге.
 > - <strong><a href="./published/angst-und-anwesenheit#предварительная-заявка" class="internal" data-metrika-goal="order_click">Предзаказ «Angst und Anwesenheit» Юрия Оленева</a></strong> — первый сборник стихов, печатная и электронная версии. Собираем предварительные заявки
 > - <strong><a href="./projects/filmclub" class="internal" data-metrika-goal="participation_click">Обсудить Black Narcissus (1947)</a></strong> — онлайн-встреча киноклуба 3 января 2027 года, 19:00 МСК.
 > - <strong><a href="./projects/bookclub" class="internal" data-metrika-goal="participation_click">Обсудить «Самсона Назорея» Владимира Жаботинского в книжном клубе 24 января 2027 года</a></strong> — онлайн-встреча в 19:00 МСК
