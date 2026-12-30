@@ -6,6 +6,7 @@ description: Московский мещанин, брюзга, любитель
 avatar: https://media.catoblepaspress.ru/authors/phdvornik/dvornik.webp
 tags:
   - куратор
+  - историк искусств
 ---
 <img src="https://media.catoblepaspress.ru/authors/phdvornik/dvornik.webp" alt="Филипп Дворник" loading="lazy">
 
