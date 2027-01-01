@@ -15,11 +15,11 @@ aliases:
 **[[published/bastards-of-sensation#Заказать|Заказать PDF →]]**
 
 ### [[published/angst-und-anwesenheit|«Angst und Anwesenheit» — Юрий Оленев]]
-Первый сборник стихов. Готовится к изданию в печатном и электронном виде.
+Первый сборник стихов. PDF доступен для заказа. Предзаказ на печатную версию по-прежнему открыт.
 
 <img src="https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp" alt="Визуализация обложки «Angst und Anwesenheit»" width="420" style="max-width: 100%; height: auto;" loading="lazy">
 
-**[[published/angst-und-anwesenheit#Предварительная заявка|Оставить предварительную заявку →]]**
+**[[published/angst-und-anwesenheit#Заказать|Заказать →]]**
 
 ### [[new-ideas-in-art|«Новые идеи в искусстве» — Евгений Медведев]]
 Книга об искусстве, 2026. Готовится к изданию.
