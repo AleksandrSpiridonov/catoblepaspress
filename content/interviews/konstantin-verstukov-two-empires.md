@@ -8,8 +8,8 @@ tags:
 date: 2026-12-15
 ---
 
-> [!info] В следующем выпуске
-> Интервью войдёт в следующий выпуск журнала «Катоблепас».
+> [!info] Видео в журнале «Катоблепас»
+> Видео интервью вышло в [[journal/№ 89 (10)|восемьдесят девятом выпуске постквантового холистического журнала «Катоблепас»]] (31 декабря 2026 года).
 
 <iframe src="https://www.youtube-nocookie.com/embed/bdTprWwKgqQ" title="Интервью с Константином Верстуковым" width="100%" style="aspect-ratio: 1 / 1; height: auto; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
