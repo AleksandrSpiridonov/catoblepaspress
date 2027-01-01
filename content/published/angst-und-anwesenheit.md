@@ -1,21 +1,19 @@
 ---
 title: Angst und Anwesenheit
-description: Первый сборник стихов Юрия Оленева. Готовится к выходу в печатном и электронном виде; собираем предварительные заявки.
+description: Первый сборник стихов Юрия Оленева. PDF доступен для заказа. Предзаказ на печатную версию по-прежнему открыт.
 aliases:
   - Angst und Anwesenheit
 author: Юрий Оленев
 year: 2026
-status: Готовится к изданию
+status: Доступно для заказа
 formats:
-  - Печатная книга
   - PDF
-  - EPUB
 cover: https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp
 ---
 
 ![Юрий Оленев — Angst und Anwesenheit. Визуализация обложки](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
 
-Первый сборник стихов [[olenev|Юрия Оленева]]. Планируем выпустить книгу в электронном и печатном виде.
+Первый сборник стихов [[olenev|Юрия Оленева]]. PDF доступен для заказа. Предзаказ на печатную версию по-прежнему открыт.
 
 ## О книге
 
@@ -27,10 +25,10 @@ cover: https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp
 
 [[olenev|Юрий Оленев]] — философ, поэт, эссеист. Его стихи публиковались в «Катоблепасе» начиная с первого выпуска, а также в антологии международной аудиовизуальной поэтической деканнале [[projects/voxcatoblepae|Vox Catoblepae]]. На сайте издательства можно прочитать его эссе [[poetry|«О поэзии»]], впервые опубликованное в № 21 журнала.
 
-## Предварительная заявка
+## Заказать
 
-Если хотите заказать сборник, напишите на [ungh@catoblepaspress.ru](mailto:ungh@catoblepaspress.ru?subject=Angst%20und%20Anwesenheit) с темой «Angst und Anwesenheit». Укажите, какая версия вас интересует: печатная или электронная.
+Если хотите заказать сборник, напишите на [ungh@catoblepaspress.ru](mailto:ungh@catoblepaspress.ru?subject=Angst%20und%20Anwesenheit) с темой «Angst und Anwesenheit». Укажите, хотите ли вы заказать PDF или оформить предзаказ на печатную версию.
 
-Мы сообщим вам стоимость, сроки выхода и порядок оформления заказа, когда они будут определены.
+В ответном письме мы сообщим стоимость и порядок оформления заказа. Предзаказ на печатную версию по-прежнему открыт.
 
 Перед отправкой заявки ознакомьтесь с [[documents/privacy|Политикой обработки персональных данных]] и [[documents/personal-data-consent|Согласием на обработку персональных данных]].
